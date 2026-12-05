@@ -1,37 +1,37 @@
 {
   "domain_source": "v2fly/domain-list-community",
-  "revision": "dbc72aba07463d0fa61f5767079969983d7cd80f",
+  "revision": "e96d9407f8fab68950769407ffcc0b0aa44cc2d2",
   "files": {
     "anthropic": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/anthropic",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/anthropic",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0"
     },
     "github-copilot": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/github-copilot",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/github-copilot",
       "sha256": "bd8f1a7a846f1111710c31b13b45262f35220a00e8dfaf4c5830dc618ec51748"
     },
     "google-deepmind": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/google-deepmind",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/google-deepmind",
       "sha256": "fa60e3f80e1487e38c04c92973102ff481c961e620b9bb11fb8585451f5ff2db"
     },
     "google-gemini": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/google-gemini",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/google-gemini",
       "sha256": "30aff080b1a90df95d5cb2bbd32884b5d21f6231631f6ed869919d4fb073e4a6"
     },
     "groq": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/groq",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/groq",
       "sha256": "d779541783d4c835ad341a13ae3c3a008bfa3e535b46f79518b92bdef17588bb"
     },
     "openai": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/openai",
-      "sha256": "25d53e9af3e04d926210d6436bd791594ef4b86f2dc3c108510ac8059d76d969"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/openai",
+      "sha256": "438ee0344c3fd05bd6a519495fbf4842b6421ce9b3a55ae06a5d312cb894baba"
     },
     "perplexity": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/perplexity",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/perplexity",
       "sha256": "570581bad658566cb493207c14ebb55110750071071e089b4c40054b00af3db0"
     },
     "xai": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/xai",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/e96d9407f8fab68950769407ffcc0b0aa44cc2d2/data/xai",
       "sha256": "4c95fc6465d5f135f5d27935e9b44f6fcc82cfaa0eb6bb4e3232c44c5c581628"
     }
   },
@@ -39,7 +39,7 @@
     {
       "name": "ChatGPT Voice (official IPs)",
       "url": "https://openai.com/chatgpt-voice.json",
-      "rules_sha256": "2c8df88d40cc9a00079f1dc4d1fc9c4afa2c6c9f67512a19f6f797dc48e6886c"
+      "rules_sha256": "fd4fa74339307c35f7e650d0c254dcd3aa6c4b34d6c0a91c39ca4a4f7f92eef8"
     },
     {
       "name": "Claude API inbound (official IPs)",
@@ -50,27 +50,37 @@
   "skipped": [
     {
       "file": "openai",
-      "line": 21,
+      "line": 23,
       "entry": "regexp:^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
     },
     {
       "file": "openai",
-      "line": 24,
+      "line": 26,
       "entry": "full:browser-intake-datadoghq.com @ads @telemetry"
     },
     {
       "file": "openai",
-      "line": 25,
+      "line": 27,
+      "entry": "full:o207216.ingest.sentry.io @ads @telemetry"
+    },
+    {
+      "file": "openai",
+      "line": 28,
+      "entry": "full:o207216.ingest.us.sentry.io @ads @telemetry"
+    },
+    {
+      "file": "openai",
+      "line": 29,
       "entry": "full:o33249.ingest.sentry.io @ads @telemetry"
     },
     {
       "file": "openai",
-      "line": 26,
+      "line": 30,
       "entry": "full:o33249.ingest.us.sentry.io @ads @telemetry"
     },
     {
       "file": "openai",
-      "line": 27,
+      "line": 31,
       "entry": "full:openai.qualtrics.com @ads"
     },
     {
@@ -114,6 +124,8 @@
       "DOMAIN-SUFFIX,openai.com",
       "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net",
       "DOMAIN-SUFFIX,openai.org",
+      "DOMAIN-SUFFIX,openaimerge.com",
+      "DOMAIN-SUFFIX,searchgpt.com",
       "DOMAIN-SUFFIX,sora.com",
       "DOMAIN-SUFFIX,turn.livekit.cloud"
     ],
@@ -219,12 +231,14 @@
       "IP-CIDR,104.211.223.134/32,no-resolve",
       "IP-CIDR,104.211.77.132/32,no-resolve",
       "IP-CIDR,104.215.182.146/32,no-resolve",
+      "IP-CIDR,104.215.78.209/32,no-resolve",
       "IP-CIDR,128.203.193.150/32,no-resolve",
       "IP-CIDR,128.24.72.208/32,no-resolve",
       "IP-CIDR,128.24.89.254/32,no-resolve",
       "IP-CIDR,13.70.126.83/32,no-resolve",
       "IP-CIDR,13.71.25.29/32,no-resolve",
       "IP-CIDR,13.71.93.12/32,no-resolve",
+      "IP-CIDR,13.75.193.255/32,no-resolve",
       "IP-CIDR,13.78.198.12/32,no-resolve",
       "IP-CIDR,13.78.35.240/32,no-resolve",
       "IP-CIDR,13.87.67.156/32,no-resolve",
@@ -272,6 +286,8 @@
       "IP-CIDR,158.158.47.203/32,no-resolve",
       "IP-CIDR,158.158.50.123/32,no-resolve",
       "IP-CIDR,158.158.54.76/32,no-resolve",
+      "IP-CIDR,158.158.7.114/32,no-resolve",
+      "IP-CIDR,158.158.7.57/32,no-resolve",
       "IP-CIDR,158.158.72.151/32,no-resolve",
       "IP-CIDR,158.158.96.28/32,no-resolve",
       "IP-CIDR,158.158.98.53/32,no-resolve",
@@ -279,6 +295,7 @@
       "IP-CIDR,172.166.108.88/32,no-resolve",
       "IP-CIDR,172.167.99.101/32,no-resolve",
       "IP-CIDR,172.169.250.133/32,no-resolve",
+      "IP-CIDR,172.171.96.166/32,no-resolve",
       "IP-CIDR,172.172.179.197/32,no-resolve",
       "IP-CIDR,172.173.91.17/32,no-resolve",
       "IP-CIDR,172.176.115.233/32,no-resolve",
@@ -313,6 +330,7 @@
       "IP-CIDR,172.202.169.179/32,no-resolve",
       "IP-CIDR,172.202.198.115/32,no-resolve",
       "IP-CIDR,172.202.198.128/32,no-resolve",
+      "IP-CIDR,172.202.200.15/32,no-resolve",
       "IP-CIDR,172.202.23.232/32,no-resolve",
       "IP-CIDR,172.202.37.233/32,no-resolve",
       "IP-CIDR,172.203.39.49/32,no-resolve",
@@ -341,9 +359,11 @@
       "IP-CIDR,191.239.243.128/32,no-resolve",
       "IP-CIDR,20.100.176.238/32,no-resolve",
       "IP-CIDR,20.101.89.121/32,no-resolve",
+      "IP-CIDR,20.102.200.13/32,no-resolve",
       "IP-CIDR,20.106.75.64/32,no-resolve",
       "IP-CIDR,20.107.200.148/32,no-resolve",
       "IP-CIDR,20.110.168.101/32,no-resolve",
+      "IP-CIDR,20.110.74.146/32,no-resolve",
       "IP-CIDR,20.113.195.227/32,no-resolve",
       "IP-CIDR,20.113.196.40/32,no-resolve",
       "IP-CIDR,20.113.199.182/32,no-resolve",
@@ -352,6 +372,7 @@
       "IP-CIDR,20.113.207.178/32,no-resolve",
       "IP-CIDR,20.113.209.102/32,no-resolve",
       "IP-CIDR,20.113.210.48/32,no-resolve",
+      "IP-CIDR,20.114.238.60/32,no-resolve",
       "IP-CIDR,20.114.70.148/32,no-resolve",
       "IP-CIDR,20.118.174.239/32,no-resolve",
       "IP-CIDR,20.118.36.228/32,no-resolve",
@@ -362,6 +383,7 @@
       "IP-CIDR,20.120.83.0/32,no-resolve",
       "IP-CIDR,20.124.184.226/32,no-resolve",
       "IP-CIDR,20.124.193.23/32,no-resolve",
+      "IP-CIDR,20.125.113.188/32,no-resolve",
       "IP-CIDR,20.125.120.177/32,no-resolve",
       "IP-CIDR,20.125.122.51/32,no-resolve",
       "IP-CIDR,20.125.138.65/32,no-resolve",
@@ -374,6 +396,7 @@
       "IP-CIDR,20.165.158.214/32,no-resolve",
       "IP-CIDR,20.165.191.7/32,no-resolve",
       "IP-CIDR,20.165.41.24/32,no-resolve",
+      "IP-CIDR,20.165.49.209/32,no-resolve",
       "IP-CIDR,20.168.16.20/32,no-resolve",
       "IP-CIDR,20.168.16.99/32,no-resolve",
       "IP-CIDR,20.168.32.85/32,no-resolve",
@@ -474,6 +497,7 @@
       "IP-CIDR,20.225.138.3/32,no-resolve",
       "IP-CIDR,20.225.156.200/32,no-resolve",
       "IP-CIDR,20.225.60.114/32,no-resolve",
+      "IP-CIDR,20.225.60.147/32,no-resolve",
       "IP-CIDR,20.226.102.146/32,no-resolve",
       "IP-CIDR,20.226.104.46/32,no-resolve",
       "IP-CIDR,20.226.124.254/32,no-resolve",
@@ -503,6 +527,7 @@
       "IP-CIDR,20.230.143.90/32,no-resolve",
       "IP-CIDR,20.230.47.206/32,no-resolve",
       "IP-CIDR,20.234.111.90/32,no-resolve",
+      "IP-CIDR,20.236.106.138/32,no-resolve",
       "IP-CIDR,20.236.141.128/32,no-resolve",
       "IP-CIDR,20.236.64.56/32,no-resolve",
       "IP-CIDR,20.237.207.200/32,no-resolve",
@@ -524,6 +549,7 @@
       "IP-CIDR,20.29.73.138/32,no-resolve",
       "IP-CIDR,20.29.78.164/32,no-resolve",
       "IP-CIDR,20.29.94.5/32,no-resolve",
+      "IP-CIDR,20.3.97.14/32,no-resolve",
       "IP-CIDR,20.37.248.26/32,no-resolve",
       "IP-CIDR,20.37.47.202/32,no-resolve",
       "IP-CIDR,20.38.171.133/32,no-resolve",
@@ -549,6 +575,8 @@
       "IP-CIDR,20.74.221.21/32,no-resolve",
       "IP-CIDR,20.78.149.97/32,no-resolve",
       "IP-CIDR,20.78.168.55/32,no-resolve",
+      "IP-CIDR,20.80.28.195/32,no-resolve",
+      "IP-CIDR,20.80.39.1/32,no-resolve",
       "IP-CIDR,20.83.246.205/32,no-resolve",
       "IP-CIDR,20.85.214.85/32,no-resolve",
       "IP-CIDR,20.85.245.104/32,no-resolve",
@@ -667,6 +695,7 @@
       "IP-CIDR,52.173.68.32/32,no-resolve",
       "IP-CIDR,52.180.153.90/32,no-resolve",
       "IP-CIDR,52.182.134.239/32,no-resolve",
+      "IP-CIDR,52.187.232.160/32,no-resolve",
       "IP-CIDR,52.188.151.95/32,no-resolve",
       "IP-CIDR,52.188.65.158/32,no-resolve",
       "IP-CIDR,52.190.199.20/32,no-resolve",
@@ -685,6 +714,7 @@
       "IP-CIDR,52.253.109.90/32,no-resolve",
       "IP-CIDR,57.154.22.182/32,no-resolve",
       "IP-CIDR,57.154.34.112/32,no-resolve",
+      "IP-CIDR,57.154.34.216/32,no-resolve",
       "IP-CIDR,57.154.40.120/32,no-resolve",
       "IP-CIDR,57.154.42.34/32,no-resolve",
       "IP-CIDR,57.154.51.173/32,no-resolve",
