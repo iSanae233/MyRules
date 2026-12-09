@@ -1,37 +1,37 @@
 {
   "domain_source": "v2fly/domain-list-community",
-  "revision": "3b638b55da25c985a89e9e00fe124030dea87eab",
+  "revision": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
   "files": {
     "anthropic": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/anthropic",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/anthropic",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0"
     },
     "github-copilot": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/github-copilot",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/github-copilot",
       "sha256": "bd8f1a7a846f1111710c31b13b45262f35220a00e8dfaf4c5830dc618ec51748"
     },
     "google-deepmind": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/google-deepmind",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/google-deepmind",
       "sha256": "fa60e3f80e1487e38c04c92973102ff481c961e620b9bb11fb8585451f5ff2db"
     },
     "google-gemini": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/google-gemini",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/google-gemini",
       "sha256": "30aff080b1a90df95d5cb2bbd32884b5d21f6231631f6ed869919d4fb073e4a6"
     },
     "groq": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/groq",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/groq",
       "sha256": "d779541783d4c835ad341a13ae3c3a008bfa3e535b46f79518b92bdef17588bb"
     },
     "openai": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/openai",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/openai",
       "sha256": "438ee0344c3fd05bd6a519495fbf4842b6421ce9b3a55ae06a5d312cb894baba"
     },
     "perplexity": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/perplexity",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/perplexity",
       "sha256": "570581bad658566cb493207c14ebb55110750071071e089b4c40054b00af3db0"
     },
     "xai": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/3b638b55da25c985a89e9e00fe124030dea87eab/data/xai",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/xai",
       "sha256": "4c95fc6465d5f135f5d27935e9b44f6fcc82cfaa0eb6bb4e3232c44c5c581628"
     }
   },
