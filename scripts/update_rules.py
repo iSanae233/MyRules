@@ -143,38 +143,43 @@ def load_domains(revision):
     return categories, dict(sorted(files.items())), skipped
 
 
-class VisibleText(HTMLParser):
-    """提取页面正文，避免匹配脚本内嵌的重复文档。"""
+class ClaudeInboundParser(HTMLParser):
+    """只读取入站章节的代码块，正文也可能提到出站网段。"""
+
     def __init__(self):
         super().__init__()
-        self.hidden = 0
+        self.inbound = False
+        self.in_pre = False
         self.parts = []
 
     def handle_starttag(self, tag, attrs):
-        if tag in {"script", "style"}:
-            self.hidden += 1
+        if tag in {"h1", "h2"}:
+            self.inbound = dict(attrs).get("id") == "inbound-ip-addresses"
+            self.in_pre = False
+        elif tag == "pre" and self.inbound:
+            self.in_pre = True
 
     def handle_endtag(self, tag):
-        if tag in {"script", "style"}:
-            self.hidden -= 1
+        if tag == "pre" and self.in_pre:
+            self.parts.append("\n")
+            self.in_pre = False
 
     def handle_data(self, data):
-        if not self.hidden and data.strip():
-            self.parts.append(data.strip())
+        if self.in_pre:
+            self.parts.append(data)
 
 
 def claude_ranges(html):
-    parser = VisibleText()
+    parser = ClaudeInboundParser()
     parser.feed(html)
-    text = "\n".join(parser.parts)
-    # 只取入站段，避免将 MCP 出口和退役 IP 当成客户端请求目标。
-    section = re.search(r"Inbound IP addresses\s+(.*?)\s+Outbound IP addresses", text, re.S)
-    if not section:
-        raise ValueError("Claude inbound/outbound section boundaries not found")
-    ranges = re.findall(r"(?<![\w:])([0-9a-fA-F:.]+/\d{1,3})(?!\w)", section[1])
-    rules = {cidr_rule(x) for x in ranges}
+    parser.close()
+    rules = set()
+    for value in "".join(parser.parts).split():
+        if not re.fullmatch(r"[0-9a-fA-F:.]+/\d{1,3}", value):
+            raise ValueError(f"Invalid Claude inbound CIDR: {value[:80]!r}")
+        rules.add(cidr_rule(value))
     if not 1 <= len(rules) <= 50:
-        raise ValueError("Unexpected Claude inbound IP count")
+        raise ValueError(f"Unexpected Claude inbound IP count: {len(rules)}")
     return rules
 
 
