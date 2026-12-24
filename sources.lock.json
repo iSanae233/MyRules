@@ -1,37 +1,37 @@
 {
   "domain_source": "v2fly/domain-list-community",
-  "revision": "2bf8665122405d576138a21d3c7d98858850b3ef",
+  "revision": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
   "files": {
     "anthropic": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/2bf8665122405d576138a21d3c7d98858850b3ef/data/anthropic",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/b5a7d40b2d852bd5021a053bd6149c6c6a0db18c/data/anthropic",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0"
     },
     "github-copilot": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/2bf8665122405d576138a21d3c7d98858850b3ef/data/github-copilot",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/b5a7d40b2d852bd5021a053bd6149c6c6a0db18c/data/github-copilot",
       "sha256": "bd8f1a7a846f1111710c31b13b45262f35220a00e8dfaf4c5830dc618ec51748"
     },
     "google-deepmind": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/2bf8665122405d576138a21d3c7d98858850b3ef/data/google-deepmind",
-      "sha256": "2d667663854873309c53c8ae6074994489e32df51661645c39563de4f7643ef0"
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/b5a7d40b2d852bd5021a053bd6149c6c6a0db18c/data/google-deepmind",
+      "sha256": "ba0590c877c0fbb518ee7e483a1276db376825640b163d81372f349733f5c915"
     },
     "google-gemini": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/2bf8665122405d576138a21d3c7d98858850b3ef/data/google-gemini",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/b5a7d40b2d852bd5021a053bd6149c6c6a0db18c/data/google-gemini",
       "sha256": "30aff080b1a90df95d5cb2bbd32884b5d21f6231631f6ed869919d4fb073e4a6"
     },
     "groq": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/2bf8665122405d576138a21d3c7d98858850b3ef/data/groq",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/b5a7d40b2d852bd5021a053bd6149c6c6a0db18c/data/groq",
       "sha256": "d779541783d4c835ad341a13ae3c3a008bfa3e535b46f79518b92bdef17588bb"
     },
     "openai": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/2bf8665122405d576138a21d3c7d98858850b3ef/data/openai",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/b5a7d40b2d852bd5021a053bd6149c6c6a0db18c/data/openai",
       "sha256": "9854a28b246aa62bf7afe361c17da1e35cea832728920090551edf3a132791b0"
     },
     "perplexity": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/2bf8665122405d576138a21d3c7d98858850b3ef/data/perplexity",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/b5a7d40b2d852bd5021a053bd6149c6c6a0db18c/data/perplexity",
       "sha256": "570581bad658566cb493207c14ebb55110750071071e089b4c40054b00af3db0"
     },
     "xai": {
-      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/2bf8665122405d576138a21d3c7d98858850b3ef/data/xai",
+      "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/b5a7d40b2d852bd5021a053bd6149c6c6a0db18c/data/xai",
       "sha256": "4c95fc6465d5f135f5d27935e9b44f6fcc82cfaa0eb6bb4e3232c44c5c581628"
     }
   },
@@ -131,13 +131,17 @@
       "DOMAIN-SUFFIX,turn.livekit.cloud"
     ],
     "Gemini / Google AI": [
-      "DOMAIN,ai.google.dev",
       "DOMAIN,aicode.clients.google.com",
       "DOMAIN,aicode.clients6.google.com",
+      "DOMAIN,aicode.googleapis.com",
+      "DOMAIN,aida.googleapis.com",
+      "DOMAIN,aisandbox-pa.googleapis.com",
       "DOMAIN,alkalicore-pa.clients.google.com",
       "DOMAIN,alkalicore-pa.clients6.google.com",
       "DOMAIN,alkalimakersuite-pa.clients.google.com",
       "DOMAIN,alkalimakersuite-pa.clients6.google.com",
+      "DOMAIN,alkalimakersuiteapplets.pa.clients.google.com",
+      "DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com",
       "DOMAIN,antigravity-pa.googleapis.com",
       "DOMAIN,antigravity.googleapis.com",
       "DOMAIN,antigravity.static.usercontent.goog",
@@ -147,16 +151,20 @@
       "DOMAIN,cloudaicompanion.googleapis.com",
       "DOMAIN,cloudcode-pa.googleapis.com",
       "DOMAIN,daily-cloudcode-pa.googleapis.com",
+      "DOMAIN,geller-pa.googleapis.com",
       "DOMAIN,geminiweb-pa.clients.google.com",
       "DOMAIN,geminiweb-pa.clients6.google.com",
+      "DOMAIN,generativelanguage.googleapis.com",
+      "DOMAIN,labstailwind.pa.googleapis.com",
       "DOMAIN,notebooklm-pa.googleapis.com",
       "DOMAIN,notebooklm.googleapis.com",
+      "DOMAIN,proactivebackend-pa.googleapis.com",
+      "DOMAIN,robinfrontend-pa.googleapis.com",
       "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com",
       "DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com",
+      "DOMAIN-SUFFIX,ai.dev",
+      "DOMAIN-SUFFIX,ai.google.dev",
       "DOMAIN-SUFFIX,ai.studio",
-      "DOMAIN-SUFFIX,aicode.googleapis.com",
-      "DOMAIN-SUFFIX,aida.googleapis.com",
-      "DOMAIN-SUFFIX,aisandbox-pa.googleapis.com",
       "DOMAIN-SUFFIX,aistudio.google.com",
       "DOMAIN-SUFFIX,antigravity-unleash.goog",
       "DOMAIN-SUFFIX,antigravity.google",
@@ -167,18 +175,15 @@
       "DOMAIN-SUFFIX,flow.google",
       "DOMAIN-SUFFIX,flow.google.com",
       "DOMAIN-SUFFIX,g.ai",
-      "DOMAIN-SUFFIX,geller-pa.googleapis.com",
       "DOMAIN-SUFFIX,gemini.google",
       "DOMAIN-SUFFIX,gemini.google.com",
       "DOMAIN-SUFFIX,gemini.gstatic.com",
       "DOMAIN-SUFFIX,gemma.ai",
       "DOMAIN-SUFFIX,generativeai.google",
-      "DOMAIN-SUFFIX,generativelanguage.googleapis.com",
       "DOMAIN-SUFFIX,jules.google",
       "DOMAIN-SUFFIX,jules.google.com",
       "DOMAIN-SUFFIX,labs.google",
       "DOMAIN-SUFFIX,labs.google.com",
-      "DOMAIN-SUFFIX,labstailwind.pa.googleapis.com",
       "DOMAIN-SUFFIX,makersuite.google.com",
       "DOMAIN-SUFFIX,notebook.google",
       "DOMAIN-SUFFIX,notebook.google.com",
@@ -186,8 +191,6 @@
       "DOMAIN-SUFFIX,notebooklm.google.com",
       "DOMAIN-SUFFIX,opal.google",
       "DOMAIN-SUFFIX,opal.google.com",
-      "DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com",
-      "DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com",
       "DOMAIN-SUFFIX,stitch.withgoogle.com"
     ],
     "Claude / Anthropic": [
